@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#071016" />
+  <title>Christmas Eve · A Little Magic</title>
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene"></canvas>
+    <div class="vignette"></div>
+    <header class="top">
+      <div class="eyebrow">DECEMBER 24 · A LITTLE MAGIC</div>
+      <h1>Christmas Eve</h1>
+      <p>Make a wish beneath the winter lights.</p>
+    </header>
+
+    <div class="side-note">✦&nbsp; PEACE · JOY · WONDER &nbsp;✦</div>
+
+    <section class="bottom-panel">
+      <div class="status-line">
+        <span class="status-dot" id="statusDot"></span>
+        <span id="status">圣诞魔法正在准备</span>
+      </div>
+      <div class="instructions">
+        <span><b>张开手掌</b>　让圣诞树显现</span>
+        <span><b>握拳</b>　绽放烟花</span>
+      </div>
+      <button id="startButton" class="magic-button">开启摄像头 · 开始魔法</button>
+      <div class="tiny-note" id="hint">也可以先欣赏开场动画。摄像头画面只在本机用于识别手势。</div>
+    </section>
+
+    <div class="camera-chip" id="cameraChip">CAMERA OFF</div>
+    <video id="camera" playsinline muted></video>
+    <div class="toast" id="toast" aria-live="polite"></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
